@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hors-champ, identité de marque</title>
+<meta name="claude:search" content="Charte de marque en français pour Hors-champ, une page Instagram de films courts, publicités et visuels faits avec l'IA en qualité VFX. On y déplace le cadre du logo sur une scène 3D, on copie les couleurs et le logo SVG, on parcourt une maquette du profil Instagram, les gabarits et le calendrier. Gris neutres et vert chroma. Aussi appelé brand book, guide de style, brand identity.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1b1c1c;--m:#767676;--c:#e4e4e1;--p:#f7f7f5;--v:#00b140}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color-scheme:light;background:var(--c);color:var(--g);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+h1,h2{font-stretch:112%;font-weight:600;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,52px)}h2{font-size:clamp(30px,3.8vw,46px);max-width:19ch}
+h3{font-size:18px;font-weight:600;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 14px;max-width:62ch}p:last-child{margin-bottom:0}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.5}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+:focus-visible{outline:3px solid var(--v);outline-offset:3px}
+.btn{min-height:44px;padding:0 18px;border:1.5px solid currentColor;font-weight:600;font-size:15px}
+.btn:hover,.btn[aria-pressed=true]{background:var(--g);color:var(--p);border-color:var(--g)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.dark{background:var(--g);color:var(--p)}.mid{background:var(--m);color:#fff}.white{background:var(--p)}
+small,.s{font-size:14px;line-height:1.45}
+nav{position:sticky;top:0;z-index:9;background:var(--c);display:flex;gap:24px;align-items:center;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;font-size:15px;line-height:56px}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{margin-right:auto;padding-right:16px}nav svg{height:26px;width:auto}
+/* ouverture */
+#stage{position:relative;height:clamp(320px,60vh,640px);background:var(--m);overflow:hidden;touch-action:pan-y;cursor:grab;user-select:none}
+#stage:active{cursor:grabbing}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 22%;pointer-events:none}
+#stage svg{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;pointer-events:none}
+.open{padding-block:clamp(24px,3vw,44px) clamp(40px,5vw,72px)}
+.open .head{margin:0;align-items:start}
+.open .row{margin-top:18px;align-items:center}
+/* idée */
+dl{margin:0;display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr)}
+dt,dd{margin:0;padding:16px 0;border-top:1px solid #ffffff40}dt{font-weight:600}
+/* logo */
+.logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+.logos>div{display:grid;place-items:center;padding:clamp(20px,4vw,56px);min-height:220px}
+.logos svg{width:100%;height:auto}.logos .big{grid-column:span 4;min-height:clamp(260px,34vw,440px)}.logos .av{grid-column:span 2}
+.logos .t{grid-column:span 2}.logos .t svg{max-width:270px}
+.av i{display:grid;place-items:center;width:min(62%,190px);aspect-ratio:1;border-radius:50%;background:var(--g)}.av svg{width:56%;transform:translateX(3%)}
+#sting .d{transform:translateX(0)}#sting.go .d{animation:out 1.6s cubic-bezier(.6,0,.15,1)}
+@keyframes out{0%,22%{transform:translateX(-64px)}70%,100%{transform:translateX(0)}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(20px,3vw,48px)}
+.three svg{width:100%;height:150px;margin-bottom:14px}
+/* couleurs */
+#cols{display:grid;grid-template-columns:40fr 25fr 18fr 12fr 5fr;height:clamp(300px,38vw,460px)}
+#cols div:last-child{}
+#sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;margin-top:32px}
+#sw button{display:block;align-self:start;width:100%}#sw b{display:block;font-size:18px}#sw i{display:block;height:44px;margin-bottom:12px;border:1px solid #1b1c1c30}
+#sw span{display:block;font-size:14px;line-height:1.45}#sw .hx{font-size:16px;text-decoration:underline;text-underline-offset:4px;min-height:44px;line-height:44px}
+/* typo */
+.spec{border-top:1.5px solid var(--g);padding:22px 0;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:12px 40px;align-items:center}
+.spec>:first-child{overflow-wrap:break-word;line-height:1.05}
+/* images */
+.pair{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:clamp(28px,4vw,56px)}
+.pair img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.pair figure{margin:0}figcaption{font-size:14px;padding:8px 12px 0 0}
+/* instagram */
+.ig{display:grid;grid-template-columns:minmax(0,410px) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.ph{background:#fff;border:10px solid var(--g);border-radius:46px;overflow:hidden;color:#111;font-stretch:100%}
+.ph .top{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 6px;font-weight:700;font-size:18px}
+.ph .top svg{width:24px}
+.pf{display:grid;grid-template-columns:84px 1fr;gap:18px;padding:10px 18px;align-items:center}
+.pf i{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--g)}.pf i svg{width:56%;transform:translateX(3%)}
+.st{display:flex;justify-content:space-between;gap:6px;text-align:left;font-size:13px;line-height:1.25}.st b{display:block;font-size:17px}
+.bio{padding:2px 18px 12px;font-size:14px;line-height:1.4}.bio b{display:block}
+.bt{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 18px 14px}.bt span{background:#ececea;border-radius:8px;text-align:center;font-weight:600;font-size:14px;line-height:34px}
+.hl{display:flex;justify-content:space-between;padding:0 14px 14px;font-size:13px;text-align:center}.hl i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--c);margin:0 auto 5px}.hl svg{width:32px;height:32px}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+#grid button{aspect-ratio:3/4;position:relative;overflow:hidden;background:var(--v)}
+#grid img{width:100%;height:100%;object-fit:cover}#grid button[aria-pressed=true]::after{content:"";position:absolute;inset:0;border:4px solid var(--v)}
+#grid button.gr[aria-pressed=true]::after{border-color:var(--g)}
+#grid button:focus-visible{outline-offset:-5px;outline-color:#fff}.gr{display:grid;place-items:center}.gr svg{width:50%}
+#post{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:32px;background:var(--c)}
+#post .v{aspect-ratio:3/4;background:var(--v);display:grid;place-items:center;overflow:hidden}#post .v img{width:100%;height:100%;object-fit:cover}#post .v svg{width:50%}
+#post .x{padding:24px 24px 24px 0;align-self:center}#post h3{font-size:24px;font-stretch:112%}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:26px 36px;margin-top:32px}
+/* gabarits */
+.tpl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,36px)}
+.tpl figure{margin:0}.tp{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--g);color:#fff;container-type:inline-size}
+.tp img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.tp .cap{position:absolute;left:8%;right:8%;bottom:29%;font-size:11.5cqw;font-stretch:112%;font-weight:600;line-height:1.02;letter-spacing:-.02em;text-shadow:0 0 30px #0008}
+.tp .cr{position:absolute;left:8%;right:8%;bottom:17%;font-size:max(12px,5.2cqw);line-height:1.2;font-stretch:75%;text-shadow:0 0 12px #000a}
+.tp .half{clip-path:inset(0 0 50% 0)}.tp .m{position:absolute;left:8%;top:13%;width:15%}
+.tp .zone{position:absolute;left:0;right:0;border:0 dashed #fff;font-size:max(12px,5cqw);padding:6px 8%}
+.tpl figcaption b{display:block;font-size:16px}
+/* rythme */
+.wk{display:grid;grid-template-columns:7.5em repeat(3,minmax(0,1fr));gap:4px}
+.wk>*{padding:14px;background:var(--c);min-height:76px;font-size:15px;line-height:1.35}
+.wk .h{background:none;min-height:0;font-weight:600;padding:8px 14px 8px 0}.wk .k{background:var(--m);color:#fff}.wk .f{background:var(--g);color:var(--p)}.wk .gn{background:var(--v)}
+.wk b{display:block}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:14px 20px 14px 0;border-top:1px solid #1b1c1c50}th{font-weight:600}
+ul{margin:0;padding:0;list-style:none}li{padding:12px 0;border-top:1px solid #ffffff40}
+footer .row{justify-content:space-between;align-items:center}footer svg{height:auto;width:min(420px,80vw)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,90px);background:var(--g);color:var(--p);padding:12px 20px;transition:transform .2s;z-index:20;visibility:hidden;font-weight:600;border:1px solid #ffffff50}#toast.on{visibility:visible;transform:translate(-50%,0)}
+@media(max-width:980px){.ig{grid-template-columns:minmax(0,1fr)}.ph{max-width:410px;width:100%;margin:auto}}
+@media(max-width:720px){.two,.head,.three{grid-template-columns:minmax(0,1fr)}.logos .big,.logos .av{grid-column:1/-1}.logos .t{grid-column:1/-1;min-height:150px}.pair,.tpl{grid-template-columns:repeat(2,minmax(0,1fr))}.pair figure{margin-bottom:14px}
+#sw{grid-template-columns:repeat(2,minmax(0,1fr))}.spec{grid-template-columns:minmax(0,1fr)}
+#post{grid-template-columns:minmax(0,1fr)}#post .x{padding:0 20px 24px}#post .v{max-height:420px;width:100%}
+.wk{grid-template-columns:repeat(3,minmax(0,1fr))}.wk .h.w{grid-column:1/-1}.wk .h.z{display:none}.wk>*{padding:10px;font-size:14px}}
+@media(max-width:480px){.notes{grid-template-columns:minmax(0,1fr)}.hl i{width:50px;height:50px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav aria-label="Sections"><a href="#top" aria-label="Hors-champ" data-lock="#1b1c1c"></a><a href="#logo">Logo</a><a href="#couleurs">Couleurs</a><a href="#typo">Typographie</a><a href="#images">Images</a><a href="#instagram">Instagram</a><a href="#rythme">Rythme</a></nav>
+
+<div id="top">
+<div id="stage" tabindex="0" role="slider" aria-label="Position du cadre sur la scène" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+<img src="img/hero-clay.jpg" alt="La scène en rendu 3D gris, sans matières"><img id="fin" src="img/hero.jpg" alt="Un cargo échoué sur un désert de sel, image finale"><svg id="fr" aria-hidden="true"></svg></div>
+<header class="open"><div class="in head"><div><h1>Dans le cadre, l’image finale. <span style="white-space:nowrap">Hors-champ</span>, tout ce qui l’a fabriquée.</h1></div>
+<div><p class="lead">Identité de marque pour une page Instagram de films courts, de publicités et de visuels faits avec l’IA, au niveau de finition d’un studio VFX.</p>
+<p class="s">Déplace le cadre sur la scène, ou change son format.</p><div class="row" id="ratios"></div></div></div></header></div>
+
+<section class="dark"><div class="in two"><div><h2>Un film sans tournage est un film entièrement hors-champ</h2><p class="lead" style="margin-top:24px">Au cinéma, le hors-champ désigne ce que le cadre ne montre pas. Ici, c’est aussi l’endroit où tu travailles : les passes, les essais, le compositing. La marque montre les deux côtés du cadre, et c’est ce qui la sépare des pages qui publient seulement des images générées.</p></div>
+<dl><dt>Promesse</dt><dd>Des images IA finies comme des plans de VFX, avec la preuve à l’appui.</dd>
+<dt>Pour qui</dt><dd>Les marques et agences qui cherchent un film sans plateau. Les réalisateurs et artistes qui regardent la méthode.</dd>
+<dt>Offre</dt><dd>Films courts, publicités, visuels.</dd>
+<dt>Caractère</dt><dd>Précis, calme, transparent. L’image parle fort, la marque parle bas.</dd>
+<dt>Compte</dt><dd>@horschamp.studio</dd>
+<dt>À vérifier</dt><dd>Nom proposé : ni le compte ni la marque (INPI) n’ont été contrôlés. Solutions de repli : Image latente, Plaque.</dd></dl></div></section>
+
+<section class="white" id="logo"><div class="in"><div class="head"><h2>Un cadre ouvert, un point qui en sort</h2><div><p>Le cadre est l’image. Le point est ce qui lui échappe : la suite de l’histoire, ou la main derrière. L’ouverture dessine aussi le C de champ.</p><div class="row"><button class="btn" id="play">Rejouer l’animation</button><button class="btn" id="cpM">Copier le symbole SVG</button><button class="btn" id="cpL">Copier le logo SVG</button></div></div></div></div>
+<div class="in logos"><div class="big" style="background:var(--c)" id="sting"></div><div class="av mid"><i data-mark="#f7f7f5"></i></div>
+<div class="t dark" data-lock="#f7f7f5"></div><div class="t mid" data-lock="#ffffff,#ffffff"></div><div class="t" style="background:var(--v)" data-lock="#1b1c1c,#1b1c1c"></div></div>
+<div class="in three" style="margin-top:clamp(32px,4vw,56px)">
+<div><svg id="cst" viewBox="-24 -24 168 148" role="img" aria-label="Construction du symbole"></svg><h3>Construction</h3><p class="s">Tout part de l’épaisseur du trait, notée e. Cadre de 7 e sur 8,3 e, ouverture de 3,5 e, point de 2,2 e centré sur l’ouverture. Zone vide autour : 2 e.</p></div>
+<div><svg id="rat" viewBox="0 0 300 120" role="img" aria-label="Le cadre en 9:16, 3:4 et 16:9"></svg><h3>Un cadre qui change de format</h3><p class="s">Le trait et le point gardent leur taille, le cadre prend le ratio du contenu : 9:16, 3:4 ou 16:9. Le symbole officiel, lui, ne se déforme pas.</p></div>
+<div><svg id="min" viewBox="0 0 300 120" role="img" aria-label="Tailles minimales du symbole"></svg><h3>Tailles et interdits</h3><p class="s">Symbole à partir de 16 px, logo complet à partir de 96 px de large. Pas de contour, d’ombre, de dégradé ni de rotation. Le point ne rentre dans le cadre que pendant l’animation.</p></div></div></section>
+
+<section id="couleurs"><div class="in"><div class="head"><h2>Les gris du plateau, le vert du fond</h2><p>Le gris 18 % est la référence d’exposition en photo et en VFX. Neutre, il ne colore aucune image posée à côté. Le vert chroma est celui des fonds d’incrustation : on le réserve au point du logo et à une publication sur douze.</p></div>
+<div id="cols" role="img" aria-label="Proportions des couleurs : cyclo 40 %, graphite 25 %, gris 18 % 18 %, plaque 12 %, chroma 5 %"></div><div id="sw"></div></div></section>
+
+<section class="white" id="typo"><div class="in"><div class="head"><h2>Une seule famille, trois largeurs</h2><p>Archivo change de largeur comme un cadre change de ratio. Elle est gratuite, se trouve sur Google Fonts et s’installe dans Photoshop, After Effects, DaVinci Resolve et Figma.</p></div>
+<div class="spec"><div style="font-size:clamp(36px,7vw,88px);font-stretch:112%;font-weight:600;letter-spacing:-.02em">Le cargo de sel</div><p class="s"><b>Titres.</b> SemiBold, largeur 112, interligne 1,05, approche −2 %. Couvertures, titres de films.</p></div>
+<div class="spec"><div style="font-size:clamp(18px,2.2vw,26px);line-height:1.45;max-width:36em">Un cargo de deux cents mètres, à quatre jours de marche de la mer. Personne ne sait qui l’a posé là.</div><p class="s"><b>Textes.</b> Regular, largeur 100, interligne 1,45. Carrousels, stories, devis.</p></div>
+<div class="spec"><div style="font-size:clamp(17px,2vw,25px);font-stretch:68%;line-height:1.25">Film court, 0:42 &nbsp; Écriture et images Hors-champ &nbsp; Étalonnage neutre &nbsp; Image générée par IA</div><p class="s"><b>Génériques.</b> Regular, largeur 68, sur une ligne. Crédits et informations techniques, comme au bas d’une affiche.</p></div></div></section>
+
+<section class="mid" id="images"><div class="in"><div class="head"><h2>Photographier l’impossible avec retenue</h2><p class="lead">Une idée irréelle par image, tout le reste crédible. C’est ce dosage qui fait passer le résultat du côté du cinéma.</p></div>
+<div class="pair" id="pair"></div>
+<div class="two"><div><h3>Réglages communs à toutes les images</h3><ul><li>Une seule source de lumière principale, douce et lisible.</li><li>Une seule couleur saturée. Tout le reste tient dans les gris.</li><li>Noirs relevés, blancs jamais brûlés, grain fin ajouté au montage.</li><li>Une échelle humaine : silhouette, fenêtre, objet connu.</li><li>Aucun texte généré dans l’image. Il se pose ensuite, en Archivo.</li></ul></div>
+<div><h3>Contrôle avant publication, à 200 %</h3><ul><li>Mains, visages, dents, bijoux.</li><li>Ombres de contact et direction des reflets.</li><li>Bords détourés, cheveux, transparences.</li><li>Vidéo : scintillement, textures qui glissent, objets qui changent.</li><li>À éviter partout : néons violets, visages lisses, lens flares, robots.</li></ul></div></div></div></section>
+
+<section class="white" id="instagram"><div class="in"><div class="head"><h2>Le profil, le jour du lancement</h2><p>Chaque projet occupe deux publications : la passe grise d’abord, l’image finale une semaine plus tard. Elles tombent l’une sous l’autre dans la grille. Touche une publication pour voir sa légende.</p></div>
+<div class="ig"><div class="ph"><div class="top"><span>horschamp.studio</span><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 17h18"/></svg></div>
+<div class="pf"><i data-mark="#f7f7f5"></i><div class="st"><span><b>12</b>publications</span><span><b>0</b>followers</span><span><b>0</b>suivi(e)s</span></div></div>
+<div class="bio"><b>Hors-champ, studio IA et VFX</b>Films courts, pubs et visuels générés par IA,<br>finis comme des plans de VFX.<br>Projets et devis en message</div>
+<div class="bt"><span>Suivre</span><span>Contacter</span></div><div class="hl" id="hl"></div><div id="grid"></div></div>
+<div><div class="lead"><p>De loin, on voit deux choses : des images qui respirent et des rendus gris qui descendent en diagonale, une colonne par semaine. Une tuile verte sert de ponctuation.</p></div>
+<div id="post" aria-live="polite"></div>
+<div class="notes"><div><h3>Grille</h3><p class="s">Vignettes en 3:4. Exporter en 1080 × 1440, ou 1080 × 1920 pour un reel en gardant le sujet dans le 3:4 central.</p></div>
+<div><h3>Épingles</h3><p class="s">Zéro ou trois publications épinglées. Une ou deux décalent les colonnes et cassent les paires.</p></div>
+<div><h3>À la une</h3><p class="s">Films en 16:9, Pubs en 9:16, Visuels en 3:4 : l’icône est le cadre au format du contenu. Le point seul mène au contact.</p></div>
+<div><h3>Transparence</h3><p class="s">Activer la mention IA d’Instagram sur chaque publication. Une pub sans client s’appelle « pub de concept ».</p></div></div></div></div></div></section>
+
+<section><div class="in"><div class="head"><h2>Quatre gabarits couvrent tous les formats</h2><p>Marge de 8 % sur les côtés. En reel et en story, garder environ 13 % libres en haut et 17 % en bas, sous l’interface d’Instagram.</p></div>
+<div class="tpl">
+<figure><div class="tp"><img src="img/station.jpg" alt=""><div class="cap">Dernière station</div><div class="cr">Film court, 0:38 &nbsp; Image générée par IA</div></div><figcaption><b>Couverture de reel</b>Titre du film et générique, rien d’autre.</figcaption></figure>
+<figure><div class="tp"><img src="img/cargo-clay.jpg" alt=""><img class="half" src="img/cargo.jpg" alt=""></div><figcaption><b>Avant et après</b>Coupe nette à mi-hauteur, sans flèche ni étiquette.</figcaption></figure>
+<figure><div class="tp" style="background:var(--p);color:var(--g)"><div class="m" data-mark="#1b1c1c"></div><div class="cap" style="text-shadow:none;bottom:40%">La glace a demandé trois passes</div><div class="cr" style="text-shadow:none;font-stretch:100%">Volume, fissures, poussière. Le cadran a été recomposé à part.</div></div><figcaption><b>Page de carrousel ou story</b>Une idée par page, vingt-cinq mots au plus.</figcaption></figure>
+<figure><div class="tp" style="display:grid;place-items:center"><div style="width:38%" data-mark="#f7f7f5"></div><div class="cr" style="text-align:center">@horschamp.studio</div></div><figcaption><b>Carton de fin</b>Deux secondes : le point sort en 12 images à 24 i/s, puis tenue.</figcaption></figure></div>
+<p class="s" style="margin-top:28px">Textes et durées des gabarits donnés à titre d’exemple.</p></div></section>
+
+<section class="white" id="rythme"><div class="in"><div class="head"><h2>Trois publications par semaine, douze pour démarrer</h2><p>Ce calendrier produit exactement la grille ci-dessus. La passe annonce, le final répond sept jours après, le même jour de la semaine.</p></div>
+<div class="wk" id="wk"></div>
+<div class="two" style="margin-top:clamp(40px,6vw,80px)"><div><h3>Structure d’une légende</h3><table><tr><th>Titre</th><td>Le cargo de sel.</td></tr><tr><th>Récit</th><td>Deux cents mètres d’acier, à quatre jours de marche de la mer.</td></tr><tr><th>Fabrication</th><td>Décor et navire générés, brume et grain ajoutés au compositing.</td></tr><tr><th>Suite</th><td>La passe grise est juste en dessous, dans la grille.</td></tr><tr><th>Hashtags</th><td>Trois à cinq, précis : #vfx #courtmetrage #aifilm</td></tr></table></div>
+<div><h3>Le ton</h3><table><tr><th>On écrit</th><th>On évite</th></tr><tr><td>Le sel vient d’une simulation, le navire d’une image.</td><td>L’IA révolutionne le cinéma !</td></tr><tr><td>Pub de concept, sans client.</td><td>Notre campagne pour une grande marque</td></tr><tr><td>Raté trois fois, voici pourquoi.</td><td>Vous n’allez pas en croire vos yeux</td></tr><tr><td>Un projet ? Écris-nous.</td><td>Like, partage et enregistre</td></tr></table></div></div></div></section>
+
+<footer class="dark"><div class="in row"><div data-lock="#f7f7f5"></div><p class="s">Visuels générés par IA pour cette présentation.<br>Projets, titres et légendes fictifs.</p></div></footer>
+<div id="toast" role="status"></div>
+<script>{
+const $=q=>document.querySelector(q),W='M8.6 0V-68.6H22.7V-41.2H61.7V-68.6H75.8V0H61.7V-28.9H22.7V0ZM116.5 1.2Q107.1 1.2 100.6 -1.8Q94.1 -4.8 90.8 -11Q87.4 -17.1 87.4 -26.3Q87.4 -35.7 90.8 -41.8Q94.1 -47.9 100.6 -50.9Q107.1 -53.8 116.5 -53.8Q125.8 -53.8 132.3 -50.9Q138.8 -47.9 142.1 -41.8Q145.5 -35.7 145.5 -26.3Q145.5 -17.1 142.1 -11Q138.8 -4.8 132.3 -1.8Q125.8 1.2 116.5 1.2ZM116.5 -9.1Q121.6 -9.1 125.1 -11Q128.6 -12.8 130.3 -16.5Q132.1 -20.1 132.1 -25.5V-27.2Q132.1 -32.6 130.3 -36.2Q128.6 -39.9 125.1 -41.7Q121.6 -43.5 116.5 -43.5Q111.3 -43.5 107.8 -41.7Q104.3 -39.9 102.6 -36.2Q100.8 -32.6 100.8 -27.2V-25.5Q100.8 -20.1 102.6 -16.5Q104.3 -12.8 107.8 -11Q111.3 -9.1 116.5 -9.1ZM155.3 0V-52.6H165.9L166.9 -43.9H167.7Q168.7 -46.5 170.5 -48.8Q172.2 -51.1 174.9 -52.5Q177.7 -53.8 181.3 -53.8Q183 -53.8 184.5 -53.6Q186.1 -53.3 187.1 -52.9V-41.1H181.9Q178.3 -41.1 175.8 -40Q173.2 -38.9 171.5 -36.9Q169.9 -34.9 169.1 -32.1Q168.3 -29.4 168.3 -26.1V0ZM216.8 1.2Q211.1 1.2 206.3 0.1Q201.5 -1 198.1 -3.1Q194.6 -5.1 192.7 -8.1Q190.9 -11.1 190.9 -15Q190.9 -15.5 190.9 -15.9Q191 -16.3 191 -16.6H204Q204 -16.4 204 -16.2Q204 -15.9 204 -15.7Q204 -13.1 205.9 -11.5Q207.7 -9.9 210.7 -9.3Q213.8 -8.6 217.1 -8.6Q220.4 -8.6 223.3 -9.1Q226.2 -9.6 228.1 -10.8Q229.9 -12.1 229.9 -14.3Q229.9 -16.9 227.7 -18.2Q225.6 -19.5 221.7 -20.3Q217.8 -21.1 212.8 -22Q208.7 -22.8 205.1 -23.9Q201.4 -25 198.6 -26.7Q195.7 -28.5 194.1 -31.2Q192.4 -33.9 192.4 -37.9Q192.4 -42 194.3 -45Q196.1 -47.9 199.4 -49.9Q202.7 -51.8 207.3 -52.8Q212 -53.8 217.6 -53.8Q222.8 -53.8 227.1 -52.8Q231.5 -51.8 234.7 -50Q237.9 -48.1 239.7 -45.4Q241.5 -42.7 241.5 -39.3Q241.5 -38.7 241.4 -38.2Q241.4 -37.6 241.4 -37.4H228.4V-38Q228.4 -40 226.9 -41.3Q225.5 -42.6 223 -43.4Q220.5 -44.1 217.2 -44.1Q215.4 -44.1 213.3 -43.8Q211.3 -43.5 209.5 -43Q207.7 -42.4 206.6 -41.5Q205.5 -40.5 205.5 -39.1Q205.5 -37.1 207.4 -36Q209.4 -34.9 212.7 -34.2Q216 -33.5 219.8 -32.7Q224.1 -31.8 228.3 -30.9Q232.4 -29.9 235.7 -28.2Q239.1 -26.6 241 -23.7Q243 -20.7 243 -15.9Q243 -11.2 241.2 -7.9Q239.3 -4.6 235.9 -2.6Q232.4 -0.6 227.6 0.3Q222.8 1.2 216.8 1.2ZM250.1 -21.2V-33.2H278.4V-21.2ZM314.2 1.2Q305 1.2 298.7 -1.8Q292.4 -4.8 289.2 -10.9Q285.9 -17 285.9 -26.3Q285.9 -35.7 289.2 -41.8Q292.4 -47.9 298.7 -50.9Q305.1 -53.8 314.2 -53.8Q320 -53.8 324.7 -52.5Q329.5 -51.2 333 -48.5Q336.5 -45.8 338.4 -41.8Q340.3 -37.9 340.3 -32.6H327.2Q327.2 -36.2 325.5 -38.6Q323.9 -41.1 320.9 -42.3Q318 -43.6 314.1 -43.6Q309.2 -43.6 306 -41.7Q302.7 -39.9 301 -36.2Q299.3 -32.6 299.3 -27.1V-25.5Q299.3 -20.1 301 -16.5Q302.7 -12.8 306.1 -10.9Q309.5 -9.1 314.6 -9.1Q318.4 -9.1 321.3 -10.4Q324.3 -11.7 326 -14.2Q327.7 -16.7 327.7 -20.1H340.3Q340.3 -14.9 338.4 -10.9Q336.5 -7 333 -4.3Q329.5 -1.6 324.7 -0.2Q320 1.2 314.2 1.2ZM350.1 0V-72.3H363.1V-46H363.8Q366 -48.7 368.9 -50.4Q371.7 -52.1 375.1 -53Q378.5 -53.8 382.1 -53.8Q388.2 -53.8 392.6 -51.8Q397 -49.8 399.3 -45.4Q401.6 -41.1 401.6 -34.1V0H388.6V-31.8Q388.6 -34.9 387.8 -37Q387 -39.1 385.5 -40.4Q384.1 -41.6 381.9 -42.2Q379.8 -42.7 377.3 -42.7Q373.4 -42.7 370.2 -41Q367 -39.3 365 -36.3Q363.1 -33.3 363.1 -29.4V0ZM430 1.2Q426.6 1.2 423.1 0.6Q419.7 -0.1 416.9 -1.7Q414 -3.3 412.3 -6.3Q410.6 -9.3 410.6 -13.9Q410.6 -19.8 413.6 -23.4Q416.5 -27 421.8 -28.8Q427.1 -30.6 434.4 -31.3Q441.6 -31.9 450.2 -31.9V-35.2Q450.2 -38 449 -39.9Q447.9 -41.8 445.3 -42.8Q442.6 -43.7 438 -43.7Q433.9 -43.7 431.2 -43Q428.5 -42.2 427.2 -41Q425.8 -39.7 425.8 -38.1V-36.8H413.1Q413 -37.3 413 -37.7Q412.9 -38.2 412.9 -38.8Q412.9 -43.4 416 -46.8Q419 -50.2 424.7 -52Q430.4 -53.8 438.5 -53.8Q446.7 -53.8 452.2 -52Q457.6 -50.1 460.4 -46.3Q463.2 -42.5 463.2 -36.6V-12.8Q463.2 -10.9 464.1 -10Q465 -9.1 466.6 -9.1H470.7V-0.4Q469.7 -0 467.5 0.5Q465.2 1.1 462.2 1.1Q458.7 1.1 456.5 0.2Q454.3 -0.8 453 -2.5Q451.8 -4.3 451.3 -6.5H450.6Q448.4 -4.2 445.3 -2.4Q442.2 -0.6 438.3 0.3Q434.5 1.2 430 1.2ZM433.5 -9.1Q436.6 -9.1 439.6 -9.9Q442.6 -10.7 444.9 -12.2Q447.3 -13.7 448.8 -15.9Q450.2 -18.1 450.2 -20.8V-23.3Q442 -23.3 436 -22.6Q430.1 -21.9 426.9 -20Q423.7 -18.2 423.7 -14.8Q423.7 -12.8 425 -11.5Q426.3 -10.3 428.5 -9.7Q430.8 -9.1 433.5 -9.1ZM476.4 0V-52.6H487L488 -44.7H488.8Q491 -47.8 493.9 -49.8Q496.8 -51.8 500.2 -52.8Q503.6 -53.8 507.2 -53.8Q513.2 -53.8 517.4 -51.7Q521.6 -49.5 523.7 -44.7H524.5Q526.8 -47.8 529.7 -49.8Q532.7 -51.8 536.2 -52.8Q539.7 -53.8 543.4 -53.8Q549.2 -53.8 553.3 -51.9Q557.5 -49.9 559.7 -45.6Q562 -41.3 562 -34.4V0H549V-32Q549 -35 548.3 -37.1Q547.5 -39.2 546.2 -40.4Q544.9 -41.6 542.9 -42.2Q541 -42.7 538.8 -42.7Q535.2 -42.7 532.3 -41Q529.3 -39.3 527.5 -36.3Q525.7 -33.3 525.7 -29.4V0H512.8V-32Q512.8 -35 512 -37.1Q511.3 -39.2 509.9 -40.4Q508.6 -41.6 506.7 -42.2Q504.8 -42.7 502.4 -42.7Q498.9 -42.7 495.9 -41Q492.9 -39.3 491.1 -36.3Q489.4 -33.3 489.4 -29.4V0ZM573.8 18V-52.6H584.4L585.5 -45H586.2Q589.3 -49.7 594.1 -51.8Q598.8 -53.8 604.5 -53.8Q611.8 -53.8 617.2 -50.9Q622.5 -48 625.4 -41.9Q628.3 -35.8 628.3 -26.3Q628.3 -16.9 625.4 -10.8Q622.5 -4.7 617.3 -1.7Q612.1 1.2 605.3 1.2Q601.4 1.2 598 0.4Q594.7 -0.5 592 -2.2Q589.3 -3.9 587.4 -6.4H586.8V18ZM601 -9.8Q605.7 -9.8 608.9 -11.6Q612 -13.4 613.5 -16.9Q615 -20.4 615 -25.5V-27Q615 -32.3 613.5 -35.8Q612 -39.3 608.8 -41.1Q605.7 -42.8 600.9 -42.8Q596.3 -42.8 593.1 -41Q589.9 -39.1 588.3 -35.6Q586.7 -32 586.7 -26.9V-25.8Q586.7 -22 587.6 -19Q588.5 -16 590.3 -14Q592.2 -12 594.8 -10.9Q597.5 -9.8 601 -9.8Z',G='#1b1c1c',V='#00b140';
+// cadre paramétrique : largeur, hauteur, épaisseur
+const fr=(w,h,e)=>`M${w-e/2} ${h/2-1.75*e}V${e/2}H${e/2}V${h-e/2}H${w-e/2}V${h/2+1.75*e}`;
+const shape=(w,h,e,c,d)=>`<path d="${fr(w,h,e)}" fill="none" stroke="${c}" stroke-width="${e}"/><circle class="d" cx="${w+1.83*e}" cy="${h/2}" r="${1.083*e}" fill="${d}"/>`;
+const M=(c,d=V)=>shape(84,100,12,c,d);
+const X='xmlns="http://www.w3.org/2000/svg"';
+const mark=(c,d)=>`<svg ${X} viewBox="0 0 119 100" aria-hidden="true">${M(c,d)}</svg>`;
+const lock=(c,d)=>`<svg ${X} viewBox="0 0 736 92" role="img" aria-label="Hors-champ"><g transform="translate(0 1) scale(.72)">${M(c,d)}</g><path transform="translate(104 73)" fill="${c}" d="${W}"/></svg>`;
+document.querySelectorAll('[data-mark]').forEach(e=>e.innerHTML=mark(...e.dataset.mark.split(',')));
+document.querySelectorAll('[data-lock]').forEach(e=>e.innerHTML=lock(...e.dataset.lock.split(',')));
+$('#sting').innerHTML=lock(G);
+$('#play').onclick=()=>{const s=$('#sting');s.classList.remove('go');void s.offsetWidth;s.classList.add('go')};
+let tm;const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>e.classList.remove('on'),1800)};
+const copy=async(t,m)=>{try{await navigator.clipboard.writeText(t);toast(m)}catch{toast('Copie refusée par le navigateur')}};
+$('#cpM').onclick=()=>copy(mark(G),'Symbole copié');$('#cpL').onclick=()=>copy(lock(G),'Logo copié');
+// ouverture
+const st=$('#stage'),R=[['3:4',3/4],['1:1',1],['16:9',16/9]];let ra=st.clientWidth<600?1:2,px=.62,py=.5;
+const draw=()=>{const w=st.clientWidth,h=st.clientHeight,r=R[ra][1];let e=Math.max(12,h*.045),H=h*.78,B=H*r;const mx=w*.8-4*e;if(B>mx){B=mx;H=B/r}
+const x=Math.max(16,Math.min(w-B-4*e,px*w-B/2)),y=Math.max(12,Math.min(h-H-12,py*h-H/2));
+$('#fr').innerHTML=`<g transform="translate(${x} ${y})">${shape(B,H,e,'#f7f7f5',V)}</g>`;
+$('#fin').style.clipPath=`inset(${y+e/2}px ${w-x-B+e/2}px ${h-y-H+e/2}px ${x+e/2}px)`;st.setAttribute('aria-valuenow',Math.round(px*100));
+document.querySelectorAll('#ratios button').forEach((b,i)=>b.setAttribute('aria-pressed',i===ra))};
+$('#ratios').innerHTML=R.map(r=>`<button class="btn">${r[0]}</button>`).join('');
+[...$('#ratios').children].forEach((b,i)=>b.onclick=()=>{ra=i;draw()});
+const mv=e=>{const b=st.getBoundingClientRect();px=Math.max(0,Math.min(1,(e.clientX-b.left)/b.width));py=Math.max(0,Math.min(1,(e.clientY-b.top)/b.height));draw()};
+st.onpointerdown=e=>{st.setPointerCapture(e.pointerId);mv(e)};st.onpointermove=e=>{if(e.buttons||e.pointerType==='mouse')mv(e)};
+st.onkeydown=e=>{const k={ArrowLeft:[-.04,0],ArrowRight:[.04,0],ArrowUp:[0,-.06],ArrowDown:[0,.06]}[e.key];if(k){e.preventDefault();px=Math.max(0,Math.min(1,px+k[0]));py=Math.max(0,Math.min(1,py+k[1]));draw()}};
+const ro=new ResizeObserver(draw);ro.observe(st);
+// construction, formats, tailles
+const ln=(a,b,c,d)=>`<path d="M${a} ${b}L${c} ${d}" stroke="${G}" stroke-width=".6"/>`,tx=(x,y,t,s=8)=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" fill="${G}">${t}</text>`;
+$('#cst').innerHTML=`<rect x="-24" y="-24" width="168" height="148" fill="#e4e4e1"/>`+M(G)+ln(0,-8,84,-8)+ln(0,-11,0,-5)+ln(84,-11,84,-5)+tx(42,-12,'7 e')+ln(-8,0,-8,100)+ln(-11,0,-5,0)+ln(-11,100,-5,100)+`<g transform="rotate(-90 -12 50)">${tx(-12,50,'8,3 e')}</g>`+ln(0,50,140,50)+tx(106,76,'2,2 e')+tx(42,115,'e = épaisseur du trait');
+$('#rat').innerHTML=`<g transform="translate(6 10)">${shape(56,100,8,G,V)}</g><g transform="translate(96 24)">${shape(54,72,8,G,V)}</g><g transform="translate(184 33)">${shape(92,54,8,G,V)}</g>`;
+$('#min').innerHTML=[[0,84],[122,48],[196,28],[246,16]].map(([x,s])=>`<g transform="translate(${x} ${100-s}) scale(${s/100})">${M(G)}</g>`).join('')+tx(50,116,'84',10)+tx(150,116,'48',10)+tx(212,116,'28',10)+tx(256,116,'16 px',10);
+// couleurs
+const C=[['Cyclo','#e4e4e1',40,'Fond principal, pages de carrousel'],['Graphite','#1b1c1c',25,'Textes, avatar, cartons de fin'],['Gris 18 %','#767676',18,'Passes 3D. Texte en blanc pur, 4,5:1'],['Plaque','#f7f7f5',12,'Logo sur sombre, fonds clairs'],['Chroma','#00b140',5,'Le point. Texte en graphite, jamais en blanc']];
+$('#cols').innerHTML=C.map(c=>`<div style="background:${c[1]}${c[0]==='Cyclo'?';box-shadow:inset 0 0 0 1px #1b1c1c30':''}"></div>`).join('');
+$('#sw').innerHTML=C.map(c=>{const n=parseInt(c[1].slice(1),16);return`<button data-h="${c[1]}"><i style="background:${c[1]}"></i><b>${c[0]}, ${c[2]} %</b><span class="hx">${c[1].toUpperCase()}</span><span>RVB ${n>>16} ${n>>8&255} ${n&255}</span><span>${c[3]}</span></button>`}).join('');
+document.querySelectorAll('#sw button').forEach(b=>b.onclick=()=>copy(b.dataset.h,b.dataset.h.toUpperCase()+' copié'));
+$('#pair').innerHTML=[['baleine','Une seule anomalie, un décor banal'],['basket','Pub : le produit net, la matière en mouvement'],['rocher','Échelle et silence'],['rocher-clay','La même image, côté fabrication']].map(p=>`<figure><img src="img/${p[0]}.jpg" alt=""><figcaption>${p[1]}</figcaption></figure>`).join('');
+// instagram
+const P=[['cargo','Le cargo de sel','Film court, final','Deux cents mètres d’acier, à quatre jours de marche de la mer. La passe grise est juste en dessous.'],
+['flacon','Flacon, onde lente','Pub de concept','Une vague de lait arrêtée au vingtième de seconde. Aucun liquide n’a été versé.'],
+['baleine','Brouillard, 6 h 40','Visuel','Quelqu’un a laissé la fenêtre ouverte au douzième étage.'],
+['cargo-clay','Le cargo de sel, passe','Passe 3D','Avant le sel et la rouille : les volumes. Le film sort dimanche prochain.'],
+['montre','Montre sous glace','Pub de concept, final','La glace a demandé trois passes. Le cadran a été recomposé à part.'],
+['station','Dernière station','Film court','La pompe marche encore. Personne n’est passé depuis novembre.'],
+['basket','Sable, 24 images','Pub de concept','Une foulée, vue par le sable.'],
+['montre-clay','Montre sous glace, passe','Passe 3D','Sans matière, on ne voit que la cassure. Final jeudi prochain.'],
+['rocher','Suspens','Visuel, final','Quarante tonnes, aucun câble.'],
+['opera','Le gardien','Film court','Il fait sa ronde tous les soirs, même depuis la crue.'],
+['','Hors-champ, jour un','Tuile verte','Ici, des films courts, des pubs et des visuels faits avec l’IA. Et tout ce qu’il y a derrière.'],
+['rocher-clay','Suspens, passe','Passe 3D','Première publication : un volume gris. L’image arrive mardi.']];
+const pic=p=>p[0]?`<img src="img/${p[0]}.jpg" alt="${p[1]}">`:mark(G,'#f7f7f5');
+$('#grid').innerHTML=P.map(p=>`<button aria-label="${p[1]}"${p[0]?'':' class="gr"'}>${pic(p)}</button>`).join('');
+const show=i=>{const p=P[i];$('#post').innerHTML=`<div class="v">${pic(p)}</div><div class="x"><p class="s">${p[2]}</p><h3>${p[1]}</h3><p>${p[3]}</p></div>`;[...$('#grid').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+[...$('#grid').children].forEach((b,i)=>b.onclick=()=>show(i));show(0);
+const ic=(w,h,k='')=>`<svg viewBox="0 0 60 60"><g transform="translate(${(60-w-14)/2} ${(60-h)/2})">${k}${shape(w,h,5,G,V)}</g></svg>`;
+$('#hl').innerHTML=[['Films',ic(44,25)],['Pubs',ic(24,42)],['Visuels',ic(32,42)],['Passes',ic(32,42,`<path d="M16 0V42M0 14H28M0 28H28" stroke="${G}" stroke-width="1.5"/>`)],['Contact',`<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="10" fill="${V}"/></svg>`]].map(h=>`<div><i>${h[1]}</i>${h[0]}</div>`).join('');
+// calendrier, de la plus ancienne à la plus récente
+const D=['Mardi','Jeudi','Dimanche'];
+$('#wk').innerHTML='<div class="h z"></div>'+D.map(d=>`<div class="h">${d}</div>`).join('')+[0,1,2,3].map(w=>`<div class="h w">Semaine ${w+1}</div>`+[0,1,2].map(d=>{const p=P[11-w*3-d];return`<div class="${!p[0]?'gn':p[2].startsWith('Passe')?'k':p[2].endsWith('final')?'f':''}" style="${''}"><b>${p[1].replace(', passe','')}</b>${p[2]}</div>`}).join('')).join('');
+}</script></body></html>
